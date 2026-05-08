@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-current.dtd">
+
+<suite name="API Testing Test Suite">
+    
+    <test name="PetStore API Tests">
+        <classes>
+            <class name="com.qa.api.tests.PetStoreAPITests">
+                <methods>
+                    <include name="testGetPetById"/>
+                    <include name="testCreatePet"/>
+                    <include name="testUpdatePet"/>
+                    <include name="testDeletePet"/>
+                    <include name="testGetPetsByStatus"/>
+                    <include name="testAPIResponseTime"/>
+                    <include name="testGetInvalidPet"/>
+                    <include name="testResponseHeaders"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

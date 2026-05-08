@@ -1,0 +1,13 @@
+target/
+.classpath
+.project
+.settings/
+*.class
+*.jar
+*.log
+.idea/
+*.iml
+test-output/
+.DS_Store
+*.exe
+.vscode/
